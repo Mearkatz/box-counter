@@ -1,0 +1,12 @@
+[package]
+name = "box-counter"
+version = "0.1.0"
+edition = "2024"
+authors = ["Beetle <drquinsey@gmail.com>"]
+description = "a box counting program"
+
+
+[dependencies]
+anyhow = "1.0.105"
+inquire = "0.9.5"
+itertools = "0.15.0"
